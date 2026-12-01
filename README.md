@@ -1,5 +1,8 @@
 # Printer Scanner — Download Latest Full Version for Windows
 
+<!-- ste-pages-link -->
+> **Indexed guide (GitHub Pages):** [Printer Scanner setup guide](https://apvydqsm.github.io/printer-scanner-guide/)
+
 ---
 
 <table>
