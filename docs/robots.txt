@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://apvydqsm.github.io/printer-scanner-guide/sitemap.xml
