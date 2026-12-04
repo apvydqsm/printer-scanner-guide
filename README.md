@@ -1,8 +1,5 @@
 # Printer Scanner — Download Latest Full Version for Windows
 
-<!-- ste-pages-link -->
-> **Indexed guide (GitHub Pages):** [Printer Scanner setup guide](https://apvydqsm.github.io/printer-scanner-guide/)
-
 ---
 
 <table>
@@ -153,17 +150,17 @@ Set default DPI and file naming in settings.
 Trademarks belong to their respective owners. Prefer packages with checksums when available. GUI screenshots may depict a different UI build than the download version shown in the badges above.
 
 
-## Today’s note (2026-11-30)
+## Today’s note (2026-12-04)
 
-**Guide last reviewed:** 2026-11-30  
+**Guide last reviewed:** 2026-12-04  
 Guide copy was refreshed for Windows download and setup readers.
 
 ### Tip of the day
-Prefer architecture-matched Windows installers (x64 on most PCs) over random portable mirrors.
+After install, launch once and confirm the main window opens before troubleshooting advanced features.
 
 ### Related tools today
-- [Outline Client](https://appzorix.pro/outline-client/) — Simple Shadowsocks-based client from Jigsaw.
-- [Psiphon](https://appzorix.pro/psiphon/) — Censorship circumvention tool with multiple transports.
-- [Everything](https://appzorix.pro/everything/) — Instant filename search across your entire NTFS drives.
+- [7-Zip](https://appzorix.pro/7-zip/) — High-compression file archiver with wide format support.
+- [Notepad++](https://appzorix.pro/notepad-plus-plus/) — Free source-code oriented text editor for Windows.
+- [Microsoft PowerToys](https://appzorix.pro/powertoys/) — Official Microsoft utilities for power users on Windows.
 
 *Auto-refreshed documentation note for [appzorix.pro](https://appzorix.pro/printer-scanner/) — Printer Scanner guide.*
